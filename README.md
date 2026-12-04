@@ -124,14 +124,13 @@ September - December 2026
 
 ## Education
 
-**Computer Engineering**
+**Information and Communication Technologies Engineering**
 
-Instituto Tecnologico de Salina Cruz (TecNM)
+Instituto Tecnológico de Salina Cruz (TecNM)
 
-2022 - 2026 (expected academic completion).
+2022 - 2026
 
-Professional internship completed. Final report and degree
-formalities pending.
+Recent graduate. Professional internship completed. Degree formalities pending.
 
 ## Selected credentials
 
